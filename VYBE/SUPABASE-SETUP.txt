@@ -1,0 +1,16 @@
+VYBE CLOUD ACCOUNT SETUP
+
+This project includes a Supabase Auth + shared-vote starter. It is not active until you create your own Supabase project and configure it.
+
+1. Create a project at https://supabase.com/ (check the current age/terms with a parent or guardian before creating an account).
+2. In Project Settings -> API, copy the Project URL and publishable key (older projects may label it anon key).
+3. Open supabase-config.js and replace the two placeholder values. Use ONLY the publishable/anon key in the browser. NEVER use service_role or secret keys in any website file.
+4. Open the SQL Editor in Supabase, paste all of supabase-setup.sql, and run it. This creates profiles and shared votes with Row Level Security.
+5. Deploy the VYBE folder to HTTPS hosting (GitHub Pages is fine for the static frontend).
+6. Open account.html, create an account, and sign in. Email confirmation may need to be enabled/configured in Supabase Auth.
+
+Important limits:
+- This starter enables real sign-up/sign-in and shared song votes on song pages and shared chart totals once configured.
+- Active time can sync to the signed-in profile using server timestamps and a capped heartbeat. It is still an engagement estimate, not verified attendance or a reward balance; browser activity cannot be made completely cheat-proof.
+- Do not collect unnecessary personal data. Never ask users for their passwords outside the secure sign-in form.
+- RLS policies are included; review them before public launch. Supabase docs: https://supabase.com/docs/guides/database/secure-data and https://supabase.com/docs/guides/database/postgres/row-level-security

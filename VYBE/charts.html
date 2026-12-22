@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore music selections on VYBE Charts.">
+  <title>VYBE Charts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7777497049279238"
+     crossorigin="anonymous"></script>
+
+<body class="vybe-charts-page">
+
+  <header class="charts-header">
+    <a href="index.html" class="charts-logo">VYBE<span>.</span></a>
+
+    <nav class="charts-nav">
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="charts.html" class="active">Charts</a>
+      <a href="artists.html">Artists</a>
+      <a href="battles.html">Battles</a>
+      <a href="moodify.html">Moodify</a>
+    <a href="profile.html" data-vybe-profile-link>VYBE ID</a><a href="favorites.html" data-vybe-favorites-link>Favorites</a>
+        </nav>
+  </header>
+
+  <main class="charts-main">
+
+    <section class="charts-hero">
+      <span class="charts-eyebrow">THE SOUND OF VYBE</span>
+      <h1>VYBE <span>CHARTS.</span></h1>
+      <p>Explore the music shaping the VYBE universe.</p>
+
+      <div class="charts-preview-notice">
+        <span>PREVIEW MODE</span>
+        <p>
+          This is a music library preview, not a ranking based on real community votes.
+          Votes shown here are local demo votes saved only in this browser, not public community results.
+        </p>
+      </div>
+    </section>
+
+    <section class="charts-content">
+
+      <div class="charts-heading">
+        <div>
+          <span class="charts-eyebrow">EXPLORE THE COLLECTION</span>
+          <h2>Music Charts</h2>
+        </div>
+        <span id="chartsCount">0 tracks</span>
+      </div>
+
+      <div class="charts-tabs">
+        <button class="chart-tab active" data-chart="all">VYBE TOP 100</button>
+        <button class="chart-tab" data-chart="global">GLOBAL</button>
+        <button class="chart-tab" data-chart="rap">TURKISH RAP</button>
+        <button class="chart-tab" data-chart="turkish">TURKISH MUSIC</button>
+      </div>
+
+      <div class="charts-list" id="chartsList"></div>
+
+      <div class="charts-empty" id="chartsEmpty" hidden>
+        <h3>No tracks found</h3>
+        <p>There are no tracks in this category yet.</p>
+      </div>
+
+    </section>
+
+    <section class="charts-bottom">
+      <span class="charts-eyebrow">YOUR MUSIC. YOUR VOICE.</span>
+      <h2>The next hit starts with a vote.</h2>
+      <p>Discover music and explore the VYBE library.</p>
+      <a href="discover.html">DISCOVER MUSIC →</a>
+    </section>
+
+  </main>
+
+  <footer class="charts-footer">
+    <a href="index.html">VYBE.</a>
+    <p>YOUR MUSIC. YOUR VOICE.</p>
+  </footer>
+
+  <script src="music-data.js"></script>
+<script src="artwork.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script><script src="cloud.js"></script>
+  <script src="vybe-core.js"></script>
+  <script src="audio-preview.js"></script>
+<script src="charts.js"></script>
+</body>
+</html>

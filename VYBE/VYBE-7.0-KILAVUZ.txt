@@ -1,0 +1,12 @@
+VYBE 7.0 — YEREL PROJE KILAVUZU
+
+1) Bu klasördeki index.html dosyasını tarayıcıda açarak siteyi deneyebilirsin.
+2) Profil: profile.html (VYBE ID). Görünen ad, aktif süre, XP ve seviye bilgileri bu tarayıcıda saklanır.
+3) Favoriler: favorites.html. Şarkı sayfasında veya Keşfet ekranında kalp simgesini kullan.
+4) Oylar: şarkı detay sayfasındaki VOTE düğmesiyle demo oyu ver. Oylar yalnızca bu cihazdaki tarayıcıda saklanır; ortak topluluk oyu değildir.
+5) Aktif süre: VYBE sekmesi görünür durumdayken sayılır. XP ilerlemesi tarayıcı depolamasında tutulur.
+6) GitHub Pages statik barındırmadır. Gerçek hesap, güvenli parola, ortak oy ve herkese açık sıralama için daha sonra backend/veritabanı ve erişim kuralları gerekir. Parola veya gizli anahtarları HTML/JS içine koyma.
+7) Google Analytics etiketi önceki sürümden kaldırıldı; siteyi ölçüm hizmetine bağlamadan önce gizlilik ve izin gereksinimlerini değerlendir.
+8) Müzik dosyaları veya izinsiz kapak görselleri barındırılmaz. Sanatçı ve şarkı adları katalog metaverisidir.
+
+ÖNEMLİ: VYBE YEDEK klasörünü sakla. GitHub'daki eski siteyi ancak bu yerel sürüm test edildikten sonra değiştir.
