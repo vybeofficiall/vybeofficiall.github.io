@@ -1,0 +1,17 @@
+VYBE 8.0 — KURULUM VE ÖZELLİKLER
+
+1) ZIP dosyasını çıkartıp içindeki VYBE klasörünü VS Code ile açın.
+2) Live Server ile index.html dosyasını çalıştırın.
+3) Profil fotoğrafı: VYBE ID sayfasına gidin ve ADD PHOTO ile PNG/JPG/WEBP seçin (en fazla 2 MB). Fotoğraf yalnızca bu tarayıcıda saklanır.
+4) Canlı aktif süre: VYBE ID sayfasında saniye saniye güncellenir. VYBE sekmesi arka plandaysa süre artmaz.
+5) Sanatçı fotoğrafları: Wikipedia REST API üzerinden çevrimiçi yüklenir. İnternet veya uygun fotoğraf yoksa tasarımdaki harf avatarı görünür. Görseller VYBE sunucusuna kopyalanmaz.
+6) Şarkı önizlemesi: Şarkı kartının üzerine fareyle gelin. Kullanılabilir resmi Apple/iTunes önizlemesi varsa en fazla 10 saniye çalar; fare karttan ayrılınca durur. Önizleme bulunamazsa ses çalmaz. Mobilde Song Battles ve şarkı detayındaki PREVIEW düğmesini kullanın.
+7) Song Battles: Her turda iki şarkı rastgele gelir. Seçiminiz ve demo yüzdeleri yalnızca bu tarayıcıda tutulur.
+
+ÖNEMLİ SINIRLAR
+- VYBE ID gerçek hesap/kimlik doğrulama sistemi değildir.
+- Oylar ve Battle sonuçları yerel demo verisidir; diğer ziyaretçilerle paylaşılmaz.
+- Profil fotoğrafı, favoriler ve yerel istatistikler aynı tarayıcıda saklanır. Tarayıcı verileri silinirse kaybolabilir.
+- Artist portraits are loaded from Wikipedia when available; source images remain hosted by their original providers.
+- Preview audio is not hosted by VYBE. Preview availability depends on Apple's public iTunes catalogue and region.
+- Gerçek üyelik ve ortak oylama için güvenli backend/veritabanı gerekir.
